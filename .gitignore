@@ -1,0 +1,40 @@
+# Byte-compiled / Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Datasets and generated splits (keep documentation)
+data/*
+!data/README.md
+!data/.gitkeep
+
+# Model checkpoints (keep documentation)
+checkpoints/*
+!checkpoints/README.md
+!checkpoints/.gitkeep
+
+# Training outputs / generated figures (keep tracked summary CSV)
+results/*
+!results/benchmark_summary.csv
+!results/README.md
+
+# Testing / IDE
+.pytest_cache/
+.coverage
+htmlcov/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
