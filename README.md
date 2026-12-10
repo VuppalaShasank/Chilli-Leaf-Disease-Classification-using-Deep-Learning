@@ -6,7 +6,7 @@ A unified multi-model deep learning benchmark and reproducible PyTorch pipeline 
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.1%2B-EE4C2C?logo=pytorch&logoColor=white)](requirements.txt)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-[Models](#-models-benchmarked) • [Methodology](#-methodology-overview) • [Repository Structure](#-repository-structure) • [Dataset](#-dataset) • [Quickstart](#-quickstart) • [Tests](#-running-tests) • [Authors](#-authors)
+[Models](#-models-benchmarked) • [Methodology](#-methodology-overview) • [Repository Structure](#-repository-structure) • [Dataset](#-dataset) • [Quickstart](#-quickstart) • [Tests](#-running-tests) • [Author](#-author)
 
 ---
 
@@ -22,9 +22,21 @@ A unified multi-model deep learning benchmark and reproducible PyTorch pipeline 
 
 See [docs/system_design.md](docs/system_design.md) for all architecture flowcharts, [docs/models/resnet50.md](docs/models/resnet50.md) for ResNet-50 notebook output plots, and [docs/benchmark_results.md](docs/benchmark_results.md) / [results/benchmark_summary.csv](results/benchmark_summary.csv) for full Macro F1, Weighted F1, ROC-AUC, and PR-AUC comparisons.
 
-### ResNet-50 System Design & Notebook Outputs
+### System Architecture Diagrams (All 5 Models)
 
-![ResNet-50 System Design](docs/assets/flowcharts/resnet50_system_design.png)
+| DenseNet-121 | EfficientNet-B4 |
+| :---: | :---: |
+| ![DenseNet-121 System Design](docs/assets/flowcharts/densenet121_system_design.png) | ![EfficientNet-B4 System Design](docs/assets/flowcharts/efficientnet_b4_system_design.png) |
+
+| MobileNetV2 | ConvNeXt-Tiny |
+| :---: | :---: |
+| ![MobileNetV2 System Design](docs/assets/flowcharts/mobilenet_v2_system_design.png) | ![ConvNeXt-Tiny System Design](docs/assets/flowcharts/convnext_tiny_system_design.png) |
+
+| ResNet-50 |
+| :---: |
+| ![ResNet-50 System Design](docs/assets/flowcharts/resnet50_system_design.png) |
+
+### ResNet-50 Notebook Outputs
 
 | Baseline Confusion Matrix | Baseline ROC Curve | Baseline vs. Tuned Comparison |
 | :---: | :---: | :---: |
@@ -199,13 +211,9 @@ The test suite (`26` tests) covers configuration validation, stratified dataset 
 
 ---
 
-## 👥 Authors
+## 👤 Author
 
-- **Vuppala Shasank** (AIE23064) — [GitHub](https://github.com/VuppalaShasank)
-- **Allam Mallik Shiva Sujith** (AIE23013)
-- **Bhaskaruni Aadi Narayana** (AIE23027)
-
-*24AIE304 Deep Learning Term Project — B.Tech CSE (AI), Amrita Vishwa Vidyapeetham*
+- **Vuppala Shasank** — B.Tech CSE (AI), Amrita Vishwa Vidyapeetham | [GitHub](https://github.com/VuppalaShasank)
 
 ---
 
